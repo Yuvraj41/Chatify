@@ -62,4 +62,11 @@ class User extends Authenticatable
             'last_seen_at' => 'datetime',
         ];
     }
+
+    public function isOnline()
+{
+    return $this->is_online
+        && $this->last_seen_at
+        && $this->last_seen_at->gt(now()->subSeconds(60));
+}
 }

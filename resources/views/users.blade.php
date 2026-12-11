@@ -7,7 +7,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="csrf-token" content="{{ csrf_token() }}">
     <title>Find People — Chatify</title>
 
 </head>
@@ -122,20 +122,84 @@
     <main class="max-w-7xl mx-auto px-6 lg:px-8 py-12">
 
 
-        {{-- Page Heading --}}
-        <section>
+        <!-- Page Heading -->
+<div class="mb-8">
 
-            <p class="text-sm text-gray-500 uppercase tracking-widest">
-                Community
-            </p>
+    <p class="text-sm uppercase tracking-widest text-gray-500 mb-3">
+        Community
+    </p>
 
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-5">
+    <h1 class="text-4xl md:text-5xl font-bold tracking-tight">
+        Find People
+    </h1>
 
-                <div>
+    <p class="text-gray-400 mt-4">
+        Discover new people and start connecting on Chatify.
+    </p>
 
-                    <h1 class="text-4xl md:text-5xl font-semibold tracking-tight mt-3">
-                        Find people
-                    </h1>
+</div>
+
+<!-- Search Bar -->
+<form method="GET"
+      action="{{ route('users.index') }}"
+      class="flex flex-col sm:flex-row gap-3 mb-10">
+
+    <div class="relative flex-1">
+
+        <svg xmlns="http://www.w3.org/2000/svg"
+             class="absolute left-4 top-1/2 -translate-y-1/2
+                    w-5 h-5 text-gray-500"
+             fill="none"
+             viewBox="0 0 24 24"
+             stroke="currentColor">
+
+            <circle cx="11" cy="11" r="8" stroke-width="2"/>
+
+            <path d="m21 21-4.35-4.35" stroke-width="2"/>
+
+        </svg>
+
+        <input
+            type="search"
+            name="search"
+            value="{{ $search }}"
+            placeholder="Search people by name or email..."
+            class="w-full rounded-xl
+                   border border-white/10
+                   bg-white/5
+                   pl-12 pr-5 py-4
+                   text-white
+                   placeholder-gray-500
+                   outline-none
+                   focus:border-white/30
+                   transition">
+
+    </div>
+
+    <button type="submit"
+            class="px-8 py-4 rounded-xl
+                   bg-white text-black
+                   font-semibold
+                   hover:bg-gray-200 transition">
+
+        Search
+
+    </button>
+
+    @if ($search)
+
+        <a href="{{ route('users.index') }}"
+           class="px-6 py-4 rounded-xl
+                  border border-white/10
+                  text-gray-400 hover:text-white">
+
+            Clear
+
+        </a>
+
+    @endif
+
+</form>
 
                     <p class="text-gray-500 mt-3 max-w-xl">
                         Find other Chatify users and connect with people
@@ -231,7 +295,7 @@
                             <div class="mt-5">
 
 
-                                @if ($user->is_online)
+                                @if ($user->isOnline())
 
                                     <div class="flex items-center gap-2">
 

@@ -472,69 +472,174 @@
         {{-- STATS --}}
         {{-- ===================================================== --}}
 
-        <section class="border-y border-white/[0.07] bg-[#0c0d10]">
+        <!-- Feature Highlights -->
+<section class="border-y border-white/10 bg-[#0d0e11]">
 
-            <div class="max-w-7xl mx-auto px-6 lg:px-8 py-10">
+    <div class="max-w-7xl mx-auto px-6 py-12">
 
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
 
-                    <div class="text-center md:text-left">
+            <!-- Real-time Messaging -->
+            <div class="group rounded-2xl border border-white/10
+                        bg-white/[0.02] p-6 text-center
+                        hover:bg-white/[0.05]
+                        hover:border-white/20
+                        transition duration-300">
 
-                        <p class="text-2xl font-semibold">
-                            Real-time
-                        </p>
+                <div class="w-12 h-12 mx-auto mb-4 rounded-xl
+                            bg-white/5 border border-white/10
+                            flex items-center justify-center
+                            group-hover:bg-white
+                            group-hover:text-black transition">
 
-                        <p class="text-sm text-gray-500 mt-1">
-                            Messaging
-                        </p>
+                    <svg class="w-6 h-6" fill="none"
+                         viewBox="0 0 24 24"
+                         stroke="currentColor" stroke-width="1.5">
 
-                    </div>
+                        <path stroke-linecap="round"
+                              stroke-linejoin="round"
+                              d="M21 11.5a8.4 8.4 0 0 1-.9 3.8
+                                 8.5 8.5 0 0 1-7.6 4.7
+                                 8.4 8.4 0 0 1-3.8-.9
+                                 L3 21l1.9-5.7
+                                 a8.4 8.4 0 0 1-.9-3.8
+                                 8.5 8.5 0 0 1 4.7-7.6
+                                 8.4 8.4 0 0 1 3.8-.9
+                                 h.5a8.5 8.5 0 0 1 8 8z"/>
 
-
-                    <div class="text-center md:text-left">
-
-                        <p class="text-2xl font-semibold">
-                            Instant
-                        </p>
-
-                        <p class="text-sm text-gray-500 mt-1">
-                            Notifications
-                        </p>
-
-                    </div>
-
-
-                    <div class="text-center md:text-left">
-
-                        <p class="text-2xl font-semibold">
-                            Live
-                        </p>
-
-                        <p class="text-sm text-gray-500 mt-1">
-                            Online status
-                        </p>
-
-                    </div>
-
-
-                    <div class="text-center md:text-left">
-
-                        <p class="text-2xl font-semibold">
-                            Simple
-                        </p>
-
-                        <p class="text-sm text-gray-500 mt-1">
-                            User experience
-                        </p>
-
-                    </div>
+                    </svg>
 
                 </div>
 
+                <h3 class="text-xl font-semibold text-white">
+                    Real-time
+                </h3>
+
+                <p class="text-sm text-gray-400 mt-2">
+                    Seamless messaging
+                </p>
+
             </div>
 
-        </section>
 
+            <!-- Instant Notifications -->
+            <div class="group rounded-2xl border border-white/10
+                        bg-white/[0.02] p-6 text-center
+                        hover:bg-white/[0.05]
+                        hover:border-white/20
+                        transition duration-300">
+
+                <div class="w-12 h-12 mx-auto mb-4 rounded-xl
+                            bg-white/5 border border-white/10
+                            flex items-center justify-center
+                            group-hover:bg-white
+                            group-hover:text-black transition">
+
+                    <svg class="w-6 h-6" fill="none"
+                         viewBox="0 0 24 24"
+                         stroke="currentColor" stroke-width="1.5">
+
+                        <path stroke-linecap="round"
+                              stroke-linejoin="round"
+                              d="M18 8a6 6 0 0 0-12 0
+                                 c0 7-3 7-3 9h18
+                                 c0-2-3-2-3-9
+                                 M10 21h4"/>
+
+                    </svg>
+
+                </div>
+
+                <h3 class="text-xl font-semibold text-white">
+                    Instant
+                </h3>
+
+                <p class="text-sm text-gray-400 mt-2">
+                    Live notifications
+                </p>
+
+            </div>
+
+
+            <!-- Online Status -->
+            <div class="group rounded-2xl border border-white/10
+                        bg-white/[0.02] p-6 text-center
+                        hover:bg-white/[0.05]
+                        hover:border-white/20
+                        transition duration-300">
+
+                <div class="w-12 h-12 mx-auto mb-4 rounded-xl
+                            bg-white/5 border border-white/10
+                            flex items-center justify-center
+                            group-hover:bg-white
+                            group-hover:text-black transition">
+
+                    <svg class="w-6 h-6" fill="none"
+                         viewBox="0 0 24 24"
+                         stroke="currentColor" stroke-width="1.5">
+
+                        <path stroke-linecap="round"
+                              stroke-linejoin="round"
+                              d="M3 12h4l3-8 4 16 3-8h4"/>
+
+                    </svg>
+
+                </div>
+
+                <h3 class="text-xl font-semibold text-white">
+                    Live
+                </h3>
+
+                <p class="text-sm text-gray-400 mt-2">
+                    Online presence
+                </p>
+
+            </div>
+
+
+            <!-- User Experience -->
+            <div class="group rounded-2xl border border-white/10
+                        bg-white/[0.02] p-6 text-center
+                        hover:bg-white/[0.05]
+                        hover:border-white/20
+                        transition duration-300">
+
+                <div class="w-12 h-12 mx-auto mb-4 rounded-xl
+                            bg-white/5 border border-white/10
+                            flex items-center justify-center
+                            group-hover:bg-white
+                            group-hover:text-black transition">
+
+                    <svg class="w-6 h-6" fill="none"
+                         viewBox="0 0 24 24"
+                         stroke="currentColor" stroke-width="1.5">
+
+                        <path stroke-linecap="round"
+                              stroke-linejoin="round"
+                              d="m12 3 2.5 6.5L21 12
+                                 l-6.5 2.5L12 21
+                                 l-2.5-6.5L3 12
+                                 l6.5-2.5L12 3z"/>
+
+                    </svg>
+
+                </div>
+
+                <h3 class="text-xl font-semibold text-white">
+                    Simple
+                </h3>
+
+                <p class="text-sm text-gray-400 mt-2">
+                    Effortless experience
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
 
 
         {{-- ===================================================== --}}

@@ -4,13 +4,27 @@ namespace App\Http\Controllers;
 
 use App\Models\User;
 use App\Models\FriendRequest;
+use Illuminate\Http\Request;
 
 class UserController extends Controller
 {
-    public function index()
+    public function index(Request $request)
     {
-        $users = User::where('id', '!=', auth()->id())->get();
+        $search = $request->input('search');
 
+        $query = User::where('id', '!=', auth()->id());
+
+        // Search users by name or email
+        if ($search) {
+            $query->where(function ($q) use ($search) {
+                $q->where('name', 'like', '%' . $search . '%')
+                  ->orWhere('email', 'like', '%' . $search . '%');
+            });
+        }
+
+        $users = $query->get();
+
+        // Check friendship status
         foreach ($users as $user) {
 
             $friendRequest = FriendRequest::where(function ($query) use ($user) {
@@ -52,6 +66,6 @@ class UserController extends Controller
             }
         }
 
-        return view('users', compact('users'));
+        return view('users', compact('users', 'search'));
     }
 }
